@@ -248,7 +248,11 @@ select {
 }
 
 .sidebar {
-  position: relative;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100dvh;
+  align-self: flex-start;
   width: 224px;
   flex-shrink: 0;
   display: flex;
@@ -257,7 +261,8 @@ select {
   background: linear-gradient(180deg, var(--bg-sidebar-start) 0%, var(--bg-sidebar-end) 100%);
   color: #ffffff;
   padding: 20px 12px;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
 }
 
 .sidebar-pattern {
@@ -340,6 +345,9 @@ select {
 }
 
 .topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
   height: 60px;
   padding: 0 28px;
   background: var(--bg-surface);
